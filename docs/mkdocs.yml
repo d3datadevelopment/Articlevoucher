@@ -1,0 +1,111 @@
+site_name: Artikelgutscheine · __PLUGIN_VERSION__
+docs_dir: .
+use_directory_urls: true
+
+theme:
+  name: material
+  language: de
+  logo: assets/logo.svg
+  palette:
+      # Palette toggle for light mode
+    - scheme: default
+      primary: blue
+      toggle:
+        icon: material/brightness-7 
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      primary: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.path
+    - content.code.copy
+    - toc.follow
+    - toc.integrate
+
+extra_css:
+  - assets/extra.css
+
+plugins:
+  - macros
+  - include-markdown
+  - search:
+      lang: de
+      separator: '[\s\-\.]+'
+
+nav:
+  - Übersicht: index.md
+  - Installation: 
+    - Überblick: installation/start.md
+    - Anforderungen: 
+      - Systemanforderungen: installation/anforderungen/systemanforderungen.md
+      - Vorbereitungen: installation/anforderungen/vorbereitungen.md
+    - Neuinstallation:
+      - Schnellstart per Composer: installation/neuinstallation/kurzanleitung.md
+      - Vorbereitungen: installation/neuinstallation/vorbereitung.md
+      - Modul zur Installation hinzufügen: installation/neuinstallation/modul_hinzufuegen.md
+      - Verwendung eigener Themes: installation/neuinstallation/verwendung_eigener_themes.md
+      - Providerspezifische Installation: installation/neuinstallation/providerspezifische_installation.md
+      - Modul im Shop aktivieren: installation/neuinstallation/modul_im_shop_aktivieren.md
+      - Shopanpassungen installieren: installation/neuinstallation/shopanpassungen_installieren.md
+      - TMP-Ordner leeren: installation/neuinstallation/tmp-ordner_leeren.md
+      - Lizenzschlüssel eintragen: installation/neuinstallation/lizenz_eintragen.md
+      - Konfiguration einstellen: installation/neuinstallation/konfiguration_einstellen.md
+      - Updatefähigkeit: installation/neuinstallation/updatefaehigkeit.md
+      - nachträgliche Anpassung der Installationsumgebung: installation/neuinstallation/umgebungsaenderungen.md
+    - Update:
+      - Wann kann ein Update ausgeführt werden?: installation/update/updatedefinition.md
+      - Modul deaktivieren: installation/update/modul_deaktivieren.md
+      - Dateien erneuern: installation/update/dateien_erneuern.md
+      - providerspezifische Installation: installation/update/providerspezifische_installation.md
+      - Modulinformationen aktualisieren: installation/update/modulinformationen_aktualisieren.md
+      - Shopanpassungen installieren: installation/update/shopanpassungen_installieren.md
+      - TMP-Ordner leeren: installation/update/tmp-ordner_leeren.md
+      - Lizenzschlüssel aktualisieren: installation/update/lizenzschluessel_aktualisieren.md
+      - Erweiterungen anpassen: installation/update/erweiterungen_anpassen.md
+    - Installationsprüfung: installation/installationspruefung.md
+    - Schnellstart: installation/schnellstart.md
+    - Deinstallation:
+      - Modulerweiterungen deaktivieren und entfernen: installation/deinstallation/modulerweiterungen_deaktivieren_und_entfernen.md
+      - Modul deaktivieren: installation/deinstallation/modul_deaktivieren.md
+      - Modul aus der Installation entfernen: installation/deinstallation/modul_aus_der_installation_entfernen.md
+      - Datenbank bereinigen: installation/deinstallation/datenbank_bereinigen.md
+      - TMP-Ordner leeren: installation/deinstallation/tmp-ordner_leeren.md
+  - Handbuch: 
+    - Einstieg:
+      - Inhalte: handbuch/inhalte.md
+    - Konfiguration:
+      - Rabatt: handbuch/konfiguration/rabatt.md
+      - Gutscheinserie: handbuch/konfiguration/gutscheinserie.md
+  - Changelog: changelog.md
+  - Support: 
+    - Hilfe und Support: support/hilfe_und_support.md
+
+extra:
+  modulename:    "Artikelgutscheine"
+  modulefolder:  "articlevoucher"
+  metadataident: "d3articlevoucher"
+  modcfgident:   "d3articlevoucher"
+  composerident: "d3/articlevoucher"
+  menutitle:     "Artikelgutscheine"
+  moduleversion: "__PLUGIN_VERSION__"
+  homepage: https://docs.oxidmodule.com/
+  generator: false
+  doc_version: "__PLUGIN_VERSION__"
+  last_updated: "__PLUGIN_DATE__"
+
+copyright: >
+  <a href="https://www.d3data.de/">Copyright &copy; 2026 D3 Data Development · Inh. Thomas Dartsch</a> ·
+  Dokumentation Stand: __PLUGIN_DATE__
+
+markdown_extensions:
+  - tables
+  - admonition
+  - toc:
+      permalink: true

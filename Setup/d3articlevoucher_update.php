@@ -28,15 +28,15 @@ class d3articlevoucher_update extends d3install_updatebase
 
     public $sModKey = 'd3articlevoucher';
     public $sModName = 'Artikelgutscheine';
-    public $sModVersion = '5.0.1.0';
-    public $sModRevision = '5010';
+    public $sModVersion = '5.0.2.0';
+    public $sModRevision = '5020';
     public $sBaseConf = '--------------------------------------------------------------------------------
-mGlv2==Nk5NRTM2QkxFTzcxampXellrTVNqWEN3K05LY0wvd0tCQmlVaWpiMjNlRWpJSTVGbllsbTVUY
-TM0RFUzd1JMclpwYlJXWHgxVGliNjAzNzhFWk1BTHVzdDJnMWZvelBXT3BRK0V0WS9leTVNRVArTERZZ
-XpndEh3ckJuNXkyKzBQSHZIc2ZWeldoZDA2SDdsN2RhenplcXhBdG4zRXZPQjkrZkxiNE1IUzI2L3BTc
-2MrVE5KUk5kR0NIbVFqUHlPK3JvR0xUWUg2N0R4TjA4aml3bWJ5TGVOUUpIRFZnaVZab0EvamYrL1RHM
-3JBRHpUTER0Zit0OWNRWlUvdE4xcGoxMkpRS3E5Tng2dHgxd082QVJsVk5mWDN4eDIrNGszNDFrREpnV
-VpMUjBMQk00QXd0RUpUdEhZRmdSaUFvcVRkc0t2ZnVvZ1BDbVpGQ1p4SFBDQWV3PT0=
+WY1v2==d2x2TWVwVjBZTzdzL2p3NTdMUmt6OHdIQ2RiekNWS3lsaHc3UitEL3Y5UUk1ZWpSall3RGtJN
+npwNTB0OXBQSVNpL3lnR3ozTHVkUFVJYlhXa0dJak5Sc0t5VjR1end2TEp2MWUyWjNDSXBkRkYvenByN
+GtLWEkvUTVqdmMvNjYzMjVyOVB5RWsvTzhQUUxka1RhQ0NrQWpiWjRKcWVTV2lJdWhFa2VTQ2JiUXBSU
+nQweDB0eXNiUG1kbWZLYWRxUDNWcXhiU3QzTFRvOGlBbFVaUXhSRUxSKzJTY3M3M2JWYjFwdkFUdE41R
+k5KbENOY1hGdDQwTW5Yc3ZodVRvOTRPZHZjL0RlRW5CNzU3K1FZZUF0akpxaVJnV3hzWVNsR3RMTEFsT
+G1UaFpvN2lTYjlkRXlTWjNENEZ5YWsvcGVhL2hPOU1QaFViT0g2K0ZsMXZ3ODhRPT0=
 --------------------------------------------------------------------------------';
     public $sRequirements = '';
 

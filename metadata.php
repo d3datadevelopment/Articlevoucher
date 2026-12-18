@@ -21,21 +21,19 @@ use OxidEsales\Eshop\Application as OxidCore;
  * Metadata version
  */
 $sMetadataVersion = '2.1';
-$logo = '<img src="https://logos.oxidmodule.com/d3logo.svg" alt="(D3)" style="height:1em;width:1em">';
 
 /**
  * Module information
  */
 $aModule = [
-'id'          => Constants::OXID_MODULE_ID,
-'title'       =>
-    $logo . ' Artikelgutscheine',
+    'id'          => Constants::OXID_MODULE_ID,
+    'title'       => '(D3) Artikelgutscheine',
     'description' =>   [
         'de' =>  'Erm&ouml;glicht Artikel als Gutscheinwert zu verwenden',
         'en' =>  '',
     ],
     'thumbnail'   => 'picture.svg',
-    'version'     => '5.0.1.0',
+    'version'     => '5.0.2.0',
     'author'      => 'D&sup3; Data Development (Inh.: Thomas Dartsch)',
     'email'       => 'support@shopmodule.com',
     'url'         => 'https://www.oxidmodule.com/',

@@ -21,7 +21,7 @@ Dieses Paket erfordert einen mit Composer installierten OXID eShop in einer in d
 Öffnen Sie eine Kommandozeile und navigieren Sie zum Stammverzeichnis des Shops (Elternverzeichnis von source und vendor). Führen Sie die folgenden Befehle aus. Passen Sie die Pfadangaben an Ihre Installationsumgebung an.
 
 ```bash
-composer require d3/articlevoucher:^5.0
+composer require d3/articlevoucher:^5.1
 ```
 
 Aktivieren Sie das Modul im Shopadmin unter "Erweiterungen -> Module".
